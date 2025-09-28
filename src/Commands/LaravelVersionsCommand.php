@@ -1,12 +1,12 @@
 <?php
 
-namespace VendorName\Skeleton\Commands;
+namespace act-training\LaravelVersions\Commands;
 
 use Illuminate\Console\Command;
 
-class SkeletonCommand extends Command
+class LaravelVersionsCommand extends Command
 {
-    public $signature = 'skeleton';
+    public $signature = 'laravel-versions';
 
     public $description = 'My command';
 
